@@ -347,7 +347,7 @@ function changeCopyURL(){
 	}
 
     document.getElementById('copyURL').innerHTML = templateString;	
-
+	history.replaceState(null, "", "?tal=" + templateString);
 }
 
 function rankTopOnRightClick(talentID) {
