@@ -25,4 +25,3 @@ var rankPointsMax = rankPoints;
 var levelCurrent = levelMax;
 
 var theRequiredLevel = levelMin - 1;
-jsLoaded=true;//needed for ajax script loading
