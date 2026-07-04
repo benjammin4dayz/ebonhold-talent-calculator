@@ -20,7 +20,8 @@ var levelMax = 80;
 var levelMin = 10;
 var tierNum = 11;
 
-var rankPoints = levelMax - levelMin + 1;
+var ashTreePoints = 22;
+var rankPoints = levelMax - levelMin + 1 + ashTreePoints;
 var rankPointsMax = rankPoints;
 var levelCurrent = levelMax;
 
